@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Malê Café e Doceria | Sorocaba</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cacau:#2b1d17;--mad:#b9712f;--ocre:#e0aa57;--creme:#f6ecd9;--vinho:#8c2f2b;--tx:#2b1d17}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Lexend,sans-serif;color:var(--tx);background:var(--creme);line-height:1.55;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"DM Serif Display",serif;font-weight:400;line-height:1.05}
+.w{padding:0 22px;max-width:1180px;margin:0 auto}
+section{padding:64px 0}
+.rot{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--vinho);margin-bottom:14px}
+.esc .rot{color:var(--ocre)}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;background:var(--vinho);color:#fff;text-decoration:none;font-weight:500;border-radius:4px;font-size:15px}
+.bt.o{background:var(--ocre);color:var(--cacau)}
+.bar{position:sticky;top:0;z-index:20;background:var(--cacau);color:var(--creme);display:flex;align-items:center;justify-content:space-between;padding:10px 22px;min-height:56px}
+.bar b{font-family:"DM Serif Display";font-weight:400;font-size:24px;letter-spacing:.02em}
+.bar .bt{min-height:40px;padding:0 16px;font-size:14px}
+.hero{background:var(--cacau);color:var(--creme);padding:0}
+.hero .hp img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%}
+.hero .ht{padding:36px 22px 56px}
+.hero h1{font-size:clamp(46px,13vw,92px);margin-bottom:18px}
+.hero h1 em{color:var(--ocre)}
+.hero p{font-size:17px;max-width:30em;margin-bottom:26px;opacity:.9}
+.bts{display:flex;flex-wrap:wrap;gap:12px}
+.faixa{background:var(--ocre);padding:22px 0;text-align:center}
+.faixa p{font-family:"DM Serif Display";font-size:clamp(22px,6vw,34px)}
+.faixa small{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-family:Lexend;margin-top:4px}
+.vit h2,.casa h2,.gal h2,.pedido h2,.duv h2,.hor h2,.dps h2{font-size:clamp(38px,10vw,64px);margin-bottom:12px}
+.sub{max-width:34em;margin-bottom:34px;opacity:.85}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border-radius:4px;box-shadow:8px 8px 0 var(--mad);min-width:0}
+.card .pic img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.ct{padding:22px 22px 26px}
+.ct .n{font-family:"DM Serif Display";color:var(--mad);font-size:20px}
+.ct h3{font-size:34px;margin:2px 0 8px}
+.ct p{margin-bottom:18px;font-size:15px}
+.esc{background:var(--cacau);color:var(--creme)}
+.casa .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.casa .tx{margin-top:28px}
+.casa p{margin-bottom:14px;max-width:34em}
+.frase{background:var(--vinho);color:var(--creme);padding:72px 0;text-align:center}
+.frase p{font-family:"DM Serif Display";font-size:clamp(30px,8vw,56px);line-height:1.12;max-width:16em;margin:0 auto}
+.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gg img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
+.gg>div:nth-child(2){margin-top:34px}
+.pedido{background:var(--ocre)}
+.pedido form{background:var(--creme);padding:26px 22px;border-radius:4px;box-shadow:8px 8px 0 var(--cacau);max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+legend{font-family:"DM Serif Display";font-size:26px;margin-bottom:10px}
+[data-pedido] label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 16px;border:2px solid var(--cacau);border-radius:4px;background:#fff;font-size:16px}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--cacau);color:var(--creme)}
+label:has(:focus-visible){outline:3px solid var(--vinho);outline-offset:2px}
+[data-pedido] input[type=text]{border:2px solid var(--cacau);border-radius:4px;padding:0 14px;font-family:inherit;margin:6px 0 16px;background:#fff}
+[data-msg]{background:#fff;border-left:4px solid var(--vinho);padding:12px 14px;margin-bottom:16px;font-size:15px}
+.duv details{border-bottom:2px solid var(--cacau);padding:6px 0}
+.duv summary{font-family:"DM Serif Display";font-size:24px}
+.duv details p{padding:0 0 16px;max-width:36em}
+.hor ul{list-style:none;padding:0;max-width:520px;margin-bottom:28px}
+.hor li{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid rgba(246,236,217,.3)}
+.hor .end{margin-bottom:24px;font-size:17px}
+.dp{background:#fff;padding:24px 22px;border-radius:4px;margin-bottom:20px;box-shadow:6px 6px 0 var(--mad)}
+.dp blockquote{font-size:16px;margin-bottom:12px}
+.dp figcaption{font-size:13px;font-weight:600;color:var(--vinho)}
+footer{background:#1d130f;color:var(--creme);padding:34px 22px 110px;text-align:center;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;transform:translateY(170%);transition:transform .3s}
+.fixo.v{transform:none}
+.fixo .bt{width:100%;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+@media(min-width:900px){
+ section{padding:96px 0}
+ .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:100svh}
+ .hero .hp{order:2}.hero .hp img{height:100%;aspect-ratio:auto}
+ .hero .ht{align-self:center;padding:60px 6vw}
+ .grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:36px}
+ .card{grid-column:span 2}.card:nth-child(4),.card:nth-child(5){grid-column:span 3}
+ .casa .w{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}.casa .tx{margin:0}
+ .gg{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .dgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.dp{margin:0}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="bar"><b>Malê</b><a data-btn data-botao-topo class="bt o" href="https://wa.me/5515981023143?text=Oi%2C%20Mal%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></header>
+<main>
+<section class="hero" style="padding:0">
+ <div class="hp"><img src="img/choc.jpg" alt="Milkshake de chocolate com chantilly" width="900" height="1200" data-abre="0"></div>
+ <div class="ht"><p class="rot" style="color:var(--ocre);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin-bottom:14px" data-abre="1">Café e doceria · Sorocaba</p>
+ <h1 data-abre="2">Doce de <em>mesa de madeira</em></h1>
+ <p data-abre="3">Bolos, tortas, milkshakes e salgados feitos na casa, num salão aconchegante de decoração retrô.</p>
+ <div class="bts" data-abre="4" data-cta-topo><a data-btn class="bt o" href="https://wa.me/5515981023143?text=Oi%2C%20Mal%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="bt" href="#vitrine">Ver a vitrine</a></div></div>
+</section>
+<div class="faixa"><p>4,9 no Google<small>153 avaliações de clientes</small></p></div>
+<section class="vit" id="vitrine"><div class="w"><p class="rot">A vitrine</p><h2>O que sai da cozinha</h2><p class="sub">Toque em pedir e a mensagem já vai pronta para o WhatsApp. Os valores a gente passa na conversa.</p>
+<div class="grid">
+<article class="card" data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolo em fatia" loading="lazy" width="1200" height="1200"></div><div class="ct"><span class="n">01</span><h3>Bolo em fatia</h3><p>Camadas de recheio com cobertura de merengue, servido no prato florido da casa.</p><a data-btn class="bt" href="https://wa.me/5515981023143?text=Oi%2C%20Mal%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20um%20bolo%20em%20fatia.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/caramelo.jpg" alt="Milkshake de caramelo" loading="lazy" width="1200" height="1200"></div><div class="ct"><span class="n">02</span><h3>Milkshake de caramelo</h3><p>Copo alto, chantilly e calda de caramelo escorrendo pelo vidro.</p><a data-btn class="bt" href="https://wa.me/5515981023143?text=Oi%2C%20Mal%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20um%20milkshake%20de%20caramelo.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/salgados.jpg" alt="Salgados com suco" loading="lazy" width="1200" height="1200"></div><div class="ct"><span class="n">03</span><h3>Salgados com suco</h3><p>Salgados assados, dourados, no prato de barro, para acompanhar um suco ou um café.</p><a data-btn class="bt" href="https://wa.me/5515981023143?text=Oi%2C%20Mal%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20um%20salgado%20com%20suco.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/choc.jpg" alt="Milkshake de chocolate" loading="lazy" width="1200" height="1200"></div><div class="ct"><span class="n">04</span><h3>Milkshake de chocolate</h3><p>Chantilly por cima e chocolate cremoso até o fundo da taça.</p><a data-btn class="bt" href="https://wa.me/5515981023143?text=Oi%2C%20Mal%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20um%20milkshake%20de%20chocolate.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/torta2.jpg" alt="Tortas" loading="lazy" width="1200" height="1200"></div><div class="ct"><span class="n">05</span><h3>Tortas</h3><p>Fatias de torta com camadas e cobertura dourada.</p><a data-btn class="bt" href="https://wa.me/5515981023143?text=Oi%2C%20Mal%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20uma%20fatia%20de%20torta.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+</div></div></section>
+<section class="frase"><div class="w"><p data-palavras>Tudo feito na casa, servido rapidinho, numa mesa de madeira que pede mais uma fatia.</p></div></section>
+<section class="casa esc"><div class="w"><div data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão do Malê com poltronas e quadros" loading="lazy" width="1200" height="900"></div></div>
+<div class="tx"><p class="rot">A casa</p><h2>Aconchego de sala de visita</h2><p>Poltronas, tapete, quadros na parede e mesas de madeira. Quem passou por lá fala de ambiente agradável, limpo e aconchegante.</p><p>O Malê começou como delivery e hoje tem salão para sentar, pedir um café e ficar.</p><a data-btn class="bt o" href="https://maps.google.com/?cid=18226769618060436617" target="_blank" rel="noopener">Ver no mapa</a></div></div></section>
+<section class="gal"><div class="w"><p class="rot">Da mesa para o feed</p><h2>Mais do Malê</h2><p class="sub">Cappuccino, suco e fatias que combinam com tarde de conversa.</p>
+<div class="gg"><div data-entra="foto"><div class="pic"><img src="img/bebidas.jpg" alt="Cappuccino e suco de frutas" loading="lazy" width="1200" height="900"></div></div><div data-entra="foto"><div class="pic"><img src="img/choc2.jpg" alt="Milkshake de chocolate com cobertura" loading="lazy" width="1200" height="900"></div></div><div data-entra="foto"><div class="pic"><img src="img/torta.jpg" alt="Fatia de torta em prato florido" loading="lazy" width="1200" height="900"></div></div><div data-entra="foto"><div class="pic"><img src="img/caramelo.jpg" alt="Milkshake de caramelo ao lado do cardápio" loading="lazy" width="1200" height="1200"></div></div></div></div></section>
+<section class="pedido"><div class="w"><p class="rot">Monte o pedido</p><h2>O que vai hoje?</h2><p class="sub">Marque o que quer e envie. A gente responde com os valores.</p>
+<form data-pedido="5515981023143" data-oi="Oi, Malê! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais os valores?">
+<fieldset><legend>Escolha</legend><label><input type="checkbox" value="bolo em fatia" checked>Bolo em fatia</label><label><input type="checkbox" value="milkshake de caramelo">Milkshake de caramelo</label><label><input type="checkbox" value="milkshake de chocolate">Milkshake de chocolate</label><label><input type="checkbox" value="salgados com suco">Salgados com suco</label><label><input type="checkbox" value="torta">Torta</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Malê! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5515981023143" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><p class="rot">Dúvidas</p><h2>Antes de pedir</h2>
+<details><summary>Como faço um pedido?</summary><p>Marque os itens em "Monte o pedido" ou toque em Pedir em cada item. A conversa abre no WhatsApp com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+<details><summary>Dá para ir até lá?</summary><p>Sim. O endereço é R. Antônio Antunes de Almeida, 50, Jardim Prestes de Barros, Sorocaba.</p></details>
+<details><summary>Qual o horário?</summary><p>Terça, quinta e sexta das 9h30 às 20h; sábado das 9h30 às 18h; segunda das 14h às 20h; quarta das 9h30 às 2h. Domingo fechado.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details></div></section>
+<section class="hor esc"><div class="w"><p class="rot">Horário e endereço</p><h2>Venha tomar um café</h2><p class="end">R. Antônio Antunes de Almeida, 50<br>Jardim Prestes de Barros, Sorocaba - SP</p><ul><li><span>Segunda-feira</span><b>14:00 – 20:00</b></li><li><span>Terça-feira</span><b>09:30 – 20:00</b></li><li><span>Quarta-feira</span><b>09:30 – 02:00</b></li><li><span>Quinta-feira</span><b>09:30 – 20:00</b></li><li><span>Sexta-feira</span><b>09:30 – 20:00</b></li><li><span>Sábado</span><b>09:30 – 18:00</b></li><li><span>Domingo</span><b>Fechado</b></li></ul>
+<div class="bts"><a data-btn class="bt o" href="https://wa.me/5515981023143?text=Oi%2C%20Mal%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div></section>
+<section class="dps"><div class="w"><p class="rot">Clientes</p><h2>Quem deu 5 estrelas</h2><div class="dgrid" style="margin-top:28px">
+<figure class="dp" data-entra="sobe"><blockquote>Incrível. ✨️<br>Estive ontem pela primeira vez e com certeza irei mais vezes.<br>Atendimento impecável, ambiente agradável, limpo e aconchegante.<br>Tudo muito gostoso e servido rapidinho. Recomendo.<br>Parabéns a equipe, ganharam mais uma cliente! ❤️</blockquote><figcaption>Júlia B., 5 estrelas no Google</figcaption></figure>
+<figure class="dp" data-entra="sobe"><blockquote>Conheço e amo a malê desde pelo menos 2020! Esse foi a ultima torta que comi de lá, e é incrível como a qualidade só melhora. O atendimento é impecável, são muito gentis. O local está muitoo lindo e aconchegante! Fui no horário do almoço de uma sexta, e estava tranquilo.<br>Recomendo muito!</blockquote><figcaption>Rafaela F., 5 estrelas no Google</figcaption></figure>
+<figure class="dp" data-entra="sobe"><blockquote>Consumo desde quando era apenas delivery, a Mayara sempre foi muito atenciosa, cuidadosa com os pedidos e entrega uma qualidade excepcional! Meus aniversarios ha anos ja sao marcados pelos bolos dela, sempre que posso agora ir ate a unidade, vou, seja com familia e amigos, faço questao de apresentar e todos saem muito satisfeitos, bem atendidos e cheios kk!<br><br>Continue fazendo seu trabalho maravilhosamente bem Ma! Se fosse possivel avaliar mais de 5 estrelas, com certeza eu daria</blockquote><figcaption>Anna I., 5 estrelas no Google</figcaption></figure>
+<figure class="dp" data-entra="sobe"><blockquote>Fui conhecer e as expectativas eram altas pois foi um lugar recomendado por uma amiga foodie como eu. E todas as expectativas foram superadas! Tudo feito na casa!<br>Pedi a limonada suiça, empada de palmito e torta de amora ❤️❤️❤️</blockquote><figcaption>Mariana T., 5 estrelas no Google</figcaption></figure>
+<figure class="dp" data-entra="sobe"><blockquote>Magnífica descreve.<br>Aconchegante, intimista, com bastante espaço, decoração retrô linda.<br>Sobre a comida… perfeição define.<br>Um cardápio completo, várias opções de doces, salgados, bebidas, etc.<br>Quanto a qualidade, é um 11/10. Eu e minha filha visitamos muitos cafés e esse foi uma grata surpresa na cidade.<br>Valores muito justos e até modestos comparados a algumas cafeterias hypadas.<br>Não só voltaria como voltarei em breve para degustar as outras opções.<br>Amamos!</blockquote><figcaption>Letícia A., 5 estrelas no Google</figcaption></figure>
+</div></div></section>
+</main>
+<footer>Malê Café e Doceria · Sorocaba - SP</footer>
+<div class="fixo" id="fx"><a data-btn class="bt o" href="https://wa.me/5515981023143?text=Oi%2C%20Mal%C3%AA%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('v',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
